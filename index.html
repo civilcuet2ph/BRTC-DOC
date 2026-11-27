@@ -1,47 +1,65 @@
-
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Download File</title>
+  <title>Download Report</title>
   <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
     body {
       font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
       display: flex;
       justify-content: center;
       align-items: center;
       min-height: 100vh;
-      margin: 0;
-      background: #f4f6f9;
+      padding: 20px;
+    }
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 420px;
+      padding: 32px 24px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
       text-align: center;
     }
-    .box {
-      background: #fff;
-      padding: 28px 22px;
-      border-radius: 12px;
-      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-      max-width: 360px;
-      width: 90%;
+    h1 {
+      font-size: 22px;
+      color: #1f2937;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 14px;
+      color: #4b5563;
+      margin-bottom: 24px;
+      line-height: 1.5;
     }
     .btn {
       display: inline-block;
-      margin-top: 16px;
-      padding: 12px 24px;
-      background: #1a73e8;
-      color: #fff;
+      background-color: #1a73e8;
+      color: #ffffff;
       text-decoration: none;
-      border-radius: 8px;
       font-weight: bold;
+      font-size: 15px;
+      padding: 12px 24px;
+      border-radius: 8px;
+    }
+    .btn:hover {
+      background-color: #1557b0;
     }
   </style>
 </head>
 <body>
-  <div class="box">
-    <h2>20261126_083558_0000.png</h2>
-    <p>নিচের বাটনে চাপলে ফাইলটি ডাউনলোড হবে।</p>
-    <a class="btn" href="https://drive.google.com/uc?export=download&id=1WSJ3d5Nl7tyuHZVT4XAN7C2B_a2pAHiE" download="20261126_083558_0000.png">
-      Download
+  <div class="card">
+    <h1>Report Document</h1>
+    <p>Click the button below to open or download the latest report file.</p>
+    <a class="btn" href="https://civilcuet2ph.github.io/BRTC-DOC/report.pdf" download="report.pdf">
+      Download Report PDF
     </a>
   </div>
 </body>
